@@ -1,5 +1,6 @@
 # Env
 build/
+secrets.h
 
 # Claude
 .claude/
